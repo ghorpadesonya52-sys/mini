@@ -20,7 +20,7 @@ class stack():
 
 s=stack()
 print("push operations")
-s.push(10)
+s.push(160)
 s.push(20)
 s.push(30)
 print("stack size is:",s.size())
